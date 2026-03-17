@@ -1,0 +1,11 @@
+Model Information:
+* title:	Cat with a Vest (V2)
+* source:	https://sketchfab.com/3d-models/cat-with-a-vest-v2-e59c5e8599144a709c731ffc8c03ef76
+* author:	katzeq (https://sketchfab.com/katzeq)
+
+Model License:
+* license type:	CC-BY-NC-ND-4.0 (http://creativecommons.org/licenses/by-nc-nd/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions can not be distributed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Cat with a Vest (V2)" (https://sketchfab.com/3d-models/cat-with-a-vest-v2-e59c5e8599144a709c731ffc8c03ef76) by katzeq (https://sketchfab.com/katzeq) licensed under CC-BY-NC-ND-4.0 (http://creativecommons.org/licenses/by-nc-nd/4.0/)

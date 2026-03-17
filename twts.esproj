@@ -1,0 +1,341 @@
+"accessors":
+  - "bufferView": 1
+    "componentType": 5126
+    "count": 65532
+    "max":
+      - 0.32507601380348206
+      - 0.6398168206214905
+      - 0.9269111752510071
+    "min":
+      - -0.3153212070465088
+      - -0.6182187795639038
+      - -0.9520077705383301
+    "type": "VEC3"
+  - "bufferView": 1
+    "byteOffset": 786384
+    "componentType": 5126
+    "count": 65532
+    "max":
+      - 0.9999998211860657
+      - 0.9999886751174927
+      - 0.999963104724884
+    "min":
+      - -0.9999867677688599
+      - -0.9999638199806213
+      - -1.0
+    "type": "VEC3"
+  - "bufferView": 0
+    "componentType": 5125
+    "count": 364752
+    "type": "SCALAR"
+  - "bufferView": 1
+    "byteOffset": 1572768
+    "componentType": 5126
+    "count": 65532
+    "max":
+      - 0.270175039768219
+      - 0.4269736707210541
+      - 0.945256233215332
+    "min":
+      - -0.31202295422554016
+      - -0.5836356282234192
+      - -0.7613975405693054
+    "type": "VEC3"
+  - "bufferView": 1
+    "byteOffset": 2359152
+    "componentType": 5126
+    "count": 65532
+    "max":
+      - 0.9999959468841553
+      - 0.9999971985816956
+      - 0.9999141693115234
+    "min":
+      - -0.9999993443489075
+      - -0.9999986886978149
+      - -0.9999881386756897
+    "type": "VEC3"
+  - "bufferView": 0
+    "byteOffset": 1459008
+    "componentType": 5125
+    "count": 350154
+    "type": "SCALAR"
+  - "bufferView": 1
+    "byteOffset": 3145536
+    "componentType": 5126
+    "count": 65532
+    "max":
+      - 0.36744970083236694
+      - 0.42271316051483154
+      - 0.9368270635604858
+    "min":
+      - -0.3629852533340454
+      - -0.6269717216491699
+      - -0.7059697508811951
+    "type": "VEC3"
+  - "bufferView": 1
+    "byteOffset": 3931920
+    "componentType": 5126
+    "count": 65532
+    "max":
+      - 0.9999881386756897
+      - 0.9999958276748657
+      - 1.0
+    "min":
+      - -0.9999962449073792
+      - -1.0
+      - -0.9999594688415527
+    "type": "VEC3"
+  - "bufferView": 0
+    "byteOffset": 2859624
+    "componentType": 5125
+    "count": 345783
+    "type": "SCALAR"
+  - "bufferView": 1
+    "byteOffset": 4718304
+    "componentType": 5126
+    "count": 65532
+    "max":
+      - 0.36698606610298157
+      - 0.6398168206214905
+      - 0.9308672547340393
+    "min":
+      - -0.3674866855144501
+      - -0.6268424987792969
+      - -0.9140828847885132
+    "type": "VEC3"
+  - "bufferView": 1
+    "byteOffset": 5504688
+    "componentType": 5126
+    "count": 65532
+    "max":
+      - 0.9999881386756897
+      - 0.9999979734420776
+      - 0.9999879598617554
+    "min":
+      - -0.9999918937683105
+      - -0.9999979138374329
+      - -0.9999984502792358
+    "type": "VEC3"
+  - "bufferView": 0
+    "byteOffset": 4242756
+    "componentType": 5125
+    "count": 344295
+    "type": "SCALAR"
+  - "bufferView": 1
+    "byteOffset": 6291072
+    "componentType": 5126
+    "count": 65532
+    "max":
+      - 0.35652458667755127
+      - 0.6392929553985596
+      - 0.9516693949699402
+    "min":
+      - -0.3476954996585846
+      - -0.6226234436035156
+      - -0.9206333160400391
+    "type": "VEC3"
+  - "bufferView": 1
+    "byteOffset": 7077456
+    "componentType": 5126
+    "count": 65532
+    "max":
+      - 1.0
+      - 0.9999608397483826
+      - 1.0
+    "min":
+      - -1.0
+      - -1.0
+      - -1.0
+    "type": "VEC3"
+  - "bufferView": 0
+    "byteOffset": 5619936
+    "componentType": 5125
+    "count": 332985
+    "type": "SCALAR"
+  - "bufferView": 1
+    "byteOffset": 7863840
+    "componentType": 5126
+    "count": 65237
+    "max":
+      - 0.3643151819705963
+      - 0.6372624635696411
+      - 0.8903628587722778
+    "min":
+      - -0.3656231164932251
+      - -0.6269717216491699
+      - -0.9519773125648499
+    "type": "VEC3"
+  - "bufferView": 1
+    "byteOffset": 8646684
+    "componentType": 5126
+    "count": 65237
+    "max":
+      - 1.0
+      - 1.0
+      - 1.0
+    "min":
+      - -1.0
+      - -1.0
+      - -1.0
+    "type": "VEC3"
+  - "bufferView": 0
+    "byteOffset": 6951876
+    "componentType": 5125
+    "count": 204435
+    "type": "SCALAR"
+"asset":
+  "extras":
+    "author": "katzeq (https://sketchfab.com/katzeq)"
+    "license": "CC-BY-NC-ND-4.0 (http://creativecommons.org/licenses/by-nc-nd/4.0/)"
+    "source": "https://sketchfab.com/3d-models/cat-with-a-vest-v2-e59c5e8599144a709c731ffc8c03ef76"
+    "title": "Cat with a Vest (V2)"
+  "generator": "Sketchfab-16.75.0"
+  "version": "2.0"
+"bufferViews":
+  - "buffer": 0
+    "byteLength": 7769616
+    "name": "floatBufferViews"
+    "target": 34963
+  - "buffer": 0
+    "byteLength": 9429528
+    "byteOffset": 7769616
+    "byteStride": 12
+    "name": "floatBufferViews"
+    "target": 34962
+"buffers":
+  - "byteLength": 17199144
+    "uri": "scene.bin"
+"materials":
+  - "doubleSided": true
+    "name": "Scene_-_Root"
+    "pbrMetallicRoughness":
+      "metallicFactor": 0.0
+      "roughnessFactor": 0.6
+"meshes":
+  - "name": "Object_0"
+    "primitives":
+      - "attributes":
+          "NORMAL": 1
+          "POSITION": 0
+        "indices": 2
+        "material": 0
+        "mode": 4
+  - "name": "Object_1"
+    "primitives":
+      - "attributes":
+          "NORMAL": 4
+          "POSITION": 3
+        "indices": 5
+        "material": 0
+        "mode": 4
+  - "name": "Object_2"
+    "primitives":
+      - "attributes":
+          "NORMAL": 7
+          "POSITION": 6
+        "indices": 8
+        "material": 0
+        "mode": 4
+  - "name": "Object_3"
+    "primitives":
+      - "attributes":
+          "NORMAL": 10
+          "POSITION": 9
+        "indices": 11
+        "material": 0
+        "mode": 4
+  - "name": "Object_4"
+    "primitives":
+      - "attributes":
+          "NORMAL": 13
+          "POSITION": 12
+        "indices": 14
+        "material": 0
+        "mode": 4
+  - "name": "Object_5"
+    "primitives":
+      - "attributes":
+          "NORMAL": 16
+          "POSITION": 15
+        "indices": 17
+        "material": 0
+        "mode": 4
+"nodes":
+  - "children":
+      - 1
+    "matrix":
+      - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+      - 0.0
+      - 2.220446049250313e-16
+      - -1.0
+      - 0.0
+      - 0.0
+      - 1.0
+      - 2.220446049250313e-16
+      - 0.0
+      - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    "name": "Sketchfab_model"
+  - "children":
+      - 2
+    "name": "root"
+  - "children":
+      - 3
+    "matrix":
+      - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+      - 0.0
+      - 2.220446049250313e-16
+      - 1.0
+      - 0.0
+      - 0.0
+      - -1.0
+      - 2.220446049250313e-16
+      - 0.0
+      - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    "name": "GLTF_SceneRootNode"
+  - "children":
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+    "name": "Mesh1.0_0"
+  - "mesh": 0
+    "name": "Object_4"
+  - "mesh": 1
+    "name": "Object_5"
+  - "mesh": 2
+    "name": "Object_6"
+  - "mesh": 3
+    "name": "Object_7"
+  - "mesh": 4
+    "name": "Object_8"
+  - "mesh": 5
+    "name": "Object_9"
+"scene": 0
+"scenes":
+  - "name": "Sketchfab_Scene"
+    "nodes":
+      - 0
+studioVersion:
+  major: 5
+  minor: 13
+  patch: 1
+  build: 25090323
+  type: Public
+  buildFlavor: release
+  timestamp: 1756939967000
+  commit: dbb02ae72be340473e8ae2878f868c47611e6861
+updateCheckpoint: 73

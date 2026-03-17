@@ -1,0 +1,10 @@
+- !<Scene/94469b7a-ceae-4383-a785-923726bad5be>
+  PackagePath: ""
+  objects: []
+  layers: !<Layers/aa006569-e849-4d63-b121-8e3940bcd368>
+    userLayers: []
+    HasOrtho: true
+  RenderOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  RenderPreviewOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  RenderOverlayOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
